@@ -3,6 +3,10 @@
 **Medialab's Facebook Fanpage ID**
 379985438715032
 
+**All Graph API search queries**  
+https://developers.facebook.com/docs/graph-api/using-graph-api#search  
+_Facebook API documentation_
+
 **nettviz**  
 https://apps.facebook.com/netvizz/  
 _Automated Facebook data extraction_ 

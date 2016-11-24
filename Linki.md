@@ -1,7 +1,13 @@
 ## Facebook API and data extraction tools
 
-**nettviz** https://apps.facebook.com/netvizz/  
-_Automated Facebook data extraction_  
+**Medialab's Facebook Fanpage ID**
+379985438715032
+
+**nettviz**  
+https://apps.facebook.com/netvizz/  
+_Automated Facebook data extraction_ 
+
+https://github.com/pablobarbera/Rfacebook
 
 ## Online dataviz tools
 
@@ -9,7 +15,17 @@ _Automated Facebook data extraction_
 
 ## Social Network Ananlysis: theory
 
+http://faculty.ucr.edu/~hanneman/nettext/  
+http://barabasi.com/networksciencebook/
+
+the scottbot irregular: data are everywhere networks demystified [blog]  
+_introduction to SNA in plain language_
+http://www.scottbot.net/HIAL/index.html@tag=networks-demystified.html  
+
 ## Social Network Ananlysis in R
+
+http://kateto.net/network-visualization
+http://sna.stanford.edu/rlabs.php
 
 ## Research Books
 

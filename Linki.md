@@ -38,5 +38,5 @@ http://www.bitbybitbook.com/
 ## Data standards
 
 **Tabular Data Package**  
-http://frictionlessdata.io/guides/tabular-data-package/
+http://frictionlessdata.io/guides/tabular-data-package/  
 http://specs.frictionlessdata.io/tabular-data-package/

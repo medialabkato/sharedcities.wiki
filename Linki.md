@@ -1,6 +1,6 @@
 ## Facebook API and data extraction tools
 
-**Medialab's Facebook Fanpage ID**
+**Medialab's Facebook Fanpage ID**  
 379985438715032
 
 **All Graph API search queries**  
@@ -34,3 +34,9 @@ http://sna.stanford.edu/rlabs.php
 ## Research Books
 
 http://www.bitbybitbook.com/
+
+## Data standards
+
+**Tabular Data Package**  
+http://frictionlessdata.io/guides/tabular-data-package/
+http://specs.frictionlessdata.io/tabular-data-package/

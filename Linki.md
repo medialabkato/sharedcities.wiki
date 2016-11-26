@@ -1,6 +1,6 @@
 ## R Programming
 
-**R for Data Science**  
+**R for Data Science** by Garrett Grolemund and Hadley Wickham  
 http://r4ds.had.co.nz/index.html
 
 ## Facebook API and data extraction tools

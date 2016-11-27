@@ -10,7 +10,7 @@ http://r4ds.had.co.nz/index.html
 
 **All Graph API search queries**  
 https://developers.facebook.com/docs/graph-api/using-graph-api#search  
-_Facebook API documentation_
+Facebook API documentation
 
 **nettviz**  
 https://apps.facebook.com/netvizz/  

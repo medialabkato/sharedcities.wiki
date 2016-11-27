@@ -1,9 +1,9 @@
-## R Programming
+# R Programming
 
 **R for Data Science** by Garrett Grolemund and Hadley Wickham  
 http://r4ds.had.co.nz/index.html
 
-## Facebook API and data extraction tools
+# Facebook API and data extraction tools
 
 **Medialab's Facebook Fanpage ID**  
 379985438715032

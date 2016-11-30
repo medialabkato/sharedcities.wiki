@@ -8,6 +8,9 @@ Introduction to data analysis in R
 **List of Digital Research Tools (for Data-Driven, Social Media, and Internet-related Research)**  
 https://docs.google.com/spreadsheets/d/1GHh7rw1XQqla9xvXg9hTNm67TGmeOXTu_Og_thIO8QI/edit#gid=1084385301
 
+**400+ Tools and innovations in scholarly communication**  
+https://docs.google.com/spreadsheets/d/1KUMSeq_Pzp4KveZ7pb5rddcssk1XBTiLHniD0d3nDqo/edit#gid=1519702055
+
 # Facebook API and data extraction tools
 
 **Medialab's Facebook Fanpage ID**  

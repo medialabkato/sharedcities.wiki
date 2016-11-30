@@ -4,6 +4,10 @@
 http://r4ds.had.co.nz/index.html
 Introduction to data analysis in R
 
+# Data Tools
+**List of Digital Research Tools (for Data-Driven, Social Media, and Internet-related Research)**  
+https://docs.google.com/spreadsheets/d/1GHh7rw1XQqla9xvXg9hTNm67TGmeOXTu_Og_thIO8QI/edit#gid=1084385301
+
 # Facebook API and data extraction tools
 
 **Medialab's Facebook Fanpage ID**  

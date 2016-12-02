@@ -11,6 +11,10 @@ https://docs.google.com/spreadsheets/d/1GHh7rw1XQqla9xvXg9hTNm67TGmeOXTu_Og_thIO
 **400+ Tools and innovations in scholarly communication**  
 https://docs.google.com/spreadsheets/d/1KUMSeq_Pzp4KveZ7pb5rddcssk1XBTiLHniD0d3nDqo/edit#gid=1519702055
 
+**GREL String Functions**  
+https://github.com/OpenRefine/OpenRefine/wiki/GREL-String-Functions
+String functions supported by OpenRefine Expression Language (GREL)
+
 # Facebook API and data extraction tools
 
 **Medialab's Facebook Fanpage ID**  

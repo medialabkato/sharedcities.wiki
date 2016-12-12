@@ -5,10 +5,14 @@ http://r4ds.had.co.nz/index.html
 Introduction to data analysis in R
 
 # Data Tools
+
+**Web & social media scraping tools**
+https://wiki.digitalmethods.net/Dmi/ToolDatabase
+
 **List of Digital Research Tools (for Data-Driven, Social Media, and Internet-related Research)**  
 https://docs.google.com/spreadsheets/d/1GHh7rw1XQqla9xvXg9hTNm67TGmeOXTu_Og_thIO8QI/edit#gid=1084385301
 
-**400+ Tools and innovations in scholarly communication**  
+**400+ Tools and innovations in scholarly communication**   
 https://docs.google.com/spreadsheets/d/1KUMSeq_Pzp4KveZ7pb5rddcssk1XBTiLHniD0d3nDqo/edit#gid=1519702055
 
 **GREL String Functions**  

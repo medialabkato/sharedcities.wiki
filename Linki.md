@@ -4,6 +4,9 @@
 http://r4ds.had.co.nz/index.html
 Introduction to data analysis in R
 
+**ggplot2 extensions**  
+https://www.ggplot2-exts.org/ggiraph.html
+
 # Data Tools
 
 **Web & social media scraping tools**

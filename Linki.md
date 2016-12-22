@@ -7,6 +7,9 @@ Introduction to data analysis in R
 **ggplot2 extensions**  
 https://www.ggplot2-exts.org/ggiraph.html
 
+**Textbook Examples: Visualizing Data by William S. Cleveland**  
+http://www.ats.ucla.edu/stat/examples/vizdata/
+
 # Data Tools
 
 **Web & social media scraping tools**

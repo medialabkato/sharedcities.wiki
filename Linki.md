@@ -67,3 +67,9 @@ http://www.bitbybitbook.com/
 **Tabular Data Package**  
 http://frictionlessdata.io/guides/tabular-data-package/  
 http://specs.frictionlessdata.io/tabular-data-package/
+
+# Digital humanities
+
+**Introduction to Digital Humanities**  
+http://dh101.humanities.ucla.edu/  
+Concepts, Methods, and Tutorials for Students and Instructors

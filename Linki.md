@@ -10,6 +10,9 @@ https://www.ggplot2-exts.org/ggiraph.html
 **Visualizing Data by William S. Cleveland** Textbook Examples  
 http://www.ats.ucla.edu/stat/examples/vizdata/
 
+**R Markdown Reference**  
+http://www.rstudio.com/wp-content/uploads/2015/03/rmarkdown-reference.pdf
+
 # Data Tools
 
 **Web & social media scraping tools**

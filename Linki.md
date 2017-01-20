@@ -46,8 +46,8 @@ https://github.com/pablobarbera/Rfacebook
 # Online dataviz tools
 
 **Highcharter**  
-_Highcharts for R tutorial_  
-http://jkunst.com/highcharter/
+http://jkunst.com/highcharter/  
+Highcharts for R tutorial
 
 # Social Network Ananlysis: theory
 
